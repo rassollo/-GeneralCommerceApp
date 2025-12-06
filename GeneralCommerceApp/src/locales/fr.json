@@ -1,0 +1,9 @@
+{
+  "translation": {
+    "loginTitle": "Connexion",
+    "emailPlaceholder": "Adresse e-mail",
+    "passwordPlaceholder": "Mot de passe",
+    "loginButton": "Entrer",
+    "noAccount": "Pas de compte? Créer un nouveau compte"
+  }
+}

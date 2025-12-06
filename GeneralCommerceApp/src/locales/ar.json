@@ -1,0 +1,9 @@
+{
+  "translation": {
+    "loginTitle": "تسجيل الدخول",
+    "emailPlaceholder": "البريد الإلكتروني",
+    "passwordPlaceholder": "كلمة المرور",
+    "loginButton": "دخول",
+    "noAccount": "ليس لديك حساب؟ إنشاء حساب جديد"
+  }
+}
